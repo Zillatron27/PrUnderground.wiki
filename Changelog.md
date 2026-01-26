@@ -8,6 +8,11 @@ All notable changes to PrUnderground.
 
 ### New Features
 
+**CX Absolute Offset** *(suggested by @Appletree23)*
+- Set CX offset as fixed amount (e.g., "CX-50") instead of just percentage
+- Toggle between Percentage and Absolute modes when creating/editing listings
+- Displays as `CX.NC1-50` for absolute or `CX.NC1-10%` for percentage
+
 **Bundles** *(suggested by @survivorbob)*
 - Sell multiple items together as a single bundle at one price
 - Create bundles with any combination of materials and quantities
@@ -23,6 +28,8 @@ All notable changes to PrUnderground.
 - Bookmarkable URLs preserve your sort preferences
 
 ### Improvements
+- CX Relative tooltip explains Ask price pricing
+- Alternating row colors (zebra striping) on all tables for better readability
 - Materials and planets now cached locally from FIO (faster load times)
 - Location autocomplete on listing form
 - Improved materials dropdown format (shows ticker + name)

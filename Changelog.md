@@ -1,0 +1,112 @@
+# Changelog
+
+All notable changes to PrUnderground.
+
+---
+
+## v1.0.2
+
+### New Features
+
+**Bundles** *(suggested by @survivorbob)*
+- Sell multiple items together as a single bundle at one price
+- Create bundles with any combination of materials and quantities
+- Browse bundles separately from individual listings
+- Bundles appear on your dashboard and public profile
+- Full JSON export/import support for bundles
+
+**Multi-Column Sorting** *(suggested by @jcheung)*
+- Click column headers to sort the browse table
+- Build multi-level sorts (e.g., sort by Location, then by Material)
+- Visual sort chips show current sort state above the table
+- Click a chip to toggle direction, click × to remove
+- Bookmarkable URLs preserve your sort preferences
+
+### Improvements
+- Materials and planets now cached locally from FIO (faster load times)
+- Location autocomplete on listing form
+- Improved materials dropdown format (shows ticker + name)
+- Shorter "Browse" label in navigation
+- Clearer form labels: "Inventory" and "Pickup Location"
+
+---
+
+## v1.0.1
+
+### New Features
+
+**JSON Import/Export**
+- Export your listings as JSON for backup
+- Import listings from JSON files
+- Versioned schema for forward compatibility
+
+**FIO Sync Architecture**
+- Background sync of FIO data to local database
+- Staleness indicators when data is >24h old
+- Graceful handling of FIO API failures
+
+### Improvements
+- Discord export now groups listings by location
+- Added favicon
+- Stock status badges on browse page
+
+### Bug Fixes
+- Fix available_quantity clearing when storage not found (stale data preserved)
+
+---
+
+## v1.0.0
+
+### New Features
+
+**Security Hardening**
+- Signed session cookies (30-day expiry)
+- Rate limiting (auth: 10/min, FIO refresh: 5/min)
+- CSRF protection on all forms
+- Audit logging (login, logout, listing CRUD, FIO refresh)
+
+**Stock Status Indicators**
+- Dashboard shows color-coded quantities (green/orange/red)
+- LOW STOCK and OUT OF STOCK badges
+- Public profile shows status without revealing inventory numbers
+
+**About Page**
+- Project description and credits
+- Dynamic version in footer
+
+**Mobile Responsive Design**
+- Full responsive layout for 768px and below
+- Horizontal scrolling tables
+- Stacked buttons and form elements
+
+**APEX-Inspired UI**
+- Dark industrial theme
+- Triple-ring spinner animations
+- HTMX loading states
+
+**FIO Caching**
+- 10-minute TTL cache for FIO API data
+- Manual "Refresh FIO Data" button
+
+### Improvements
+- Two-step login flow
+- Account settings page
+- Optional expiry dates for Special listings
+- Material autocomplete on browse page
+- Notes column with truncation and hover tooltip
+
+---
+
+## v0.x (Pre-release)
+
+**Live Inventory Tracking**
+- Storage selection with reserve quantity
+- Live inventory from FIO /storage endpoint
+- CX Stations grouped first in dropdowns
+- Company code/name fetched on login
+
+**MVP Features**
+- FIO authentication
+- Listings CRUD
+- Public profiles
+- Browse with filters

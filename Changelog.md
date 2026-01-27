@@ -4,6 +4,35 @@ All notable changes to PrUnderground.
 
 ---
 
+## v1.0.3
+
+### New Features
+
+**APEX Embed Mode**
+- Embed PrUnderground in Refined PrUn's XIT WEB tiles with full authentication support
+- Debug URL parameters: `?embed=1`, `?narrow=1`, `?chrome=0` for testing and embedding
+
+**Four-Tier Responsive Design**
+- Optimized layouts for narrow (≤540px), medium (541-723px), wide-medium (724-986px), and desktop (>986px) screens
+- Hamburger menu for narrow viewports
+- Stock dots replace text badges on narrow screens
+- CX locations abbreviate on narrow screens (e.g., "Moria Station" → "MOR")
+- Large numbers condense on narrow screens (e.g., "1,500,000" → "1.5m")
+- Condensed table layouts hide less critical columns at smaller widths
+
+### Security
+
+- FIO API keys now encrypted at rest using Fernet
+- Removed legacy unsigned cookie authentication bypass
+- Fixed potential XSS vulnerability in import error display
+- Tightened CSP frame-ancestors to specific Prosperous Universe domains
+
+### Upgrade Notes
+
+- Run `python scripts/encrypt_existing_keys.py` to encrypt existing API keys in your database
+
+---
+
 ## v1.0.2
 
 ### New Features

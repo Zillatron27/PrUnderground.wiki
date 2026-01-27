@@ -27,6 +27,12 @@ All notable changes to PrUnderground.
 - Fixed potential XSS vulnerability in import error display
 - Tightened CSP frame-ancestors to specific Prosperous Universe domains
 
+### Bug Fixes
+
+- Fixed container max-width not applying on wide screens (>986px)
+- Fixed mixed content errors when embedded behind Cloudflare tunnel (added ProxyHeadersMiddleware)
+- Added automatic cache-busting for static assets using file modification timestamps
+
 ### Upgrade Notes
 
 - Run `python scripts/encrypt_existing_keys.py` to encrypt existing API keys in your database

@@ -4,6 +4,39 @@ All notable changes to PrUnderground.
 
 ---
 
+## v1.0.4
+
+### New Features
+
+**Bundle Stock Modes**
+- **Manual Quantity**: Set a specific quantity available (existing behavior)
+- **Unlimited**: Display as unlimited stock with ∞ symbol
+- **Made to Order**: Show "Made to Order" badge with optional ready quantity
+- **FIO Sync**: Automatically calculate available bundles from FIO inventory
+  - Live inventory preview shows stock levels for each material
+  - Displays how many complete bundles can be made from current inventory
+
+### UI Improvements
+
+**Form Button Layout**
+- Submit and Cancel buttons now appear side-by-side on the first row
+- Delete button moved to a separate second row with visual separation
+- Maintains side-by-side layout on mobile for primary actions
+
+**Listing Edit Form**
+- Added missing Delete button (now consistent with bundle edit form)
+
+**Dashboard Table (Narrow Viewports)**
+- Long bundle names are now truncated with ellipsis to prevent horizontal overflow
+- "(X ready)" text hidden on narrow screens - badge provides sufficient context
+- All columns (Name, Qty, Price, Location) remain visible without scrolling
+
+### Upgrade Notes
+
+- Run `python scripts/migrate_bundle_stock_mode.py` to migrate existing bundles to use the new stock mode field
+
+---
+
 ## v1.0.3
 
 ### New Features

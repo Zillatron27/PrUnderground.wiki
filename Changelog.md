@@ -9,8 +9,7 @@ All notable changes to PrUnderground.
 ### New Features
 
 **Low Stock Thresholds**
-- Set custom low stock threshold per listing (default: 10)
-- Optional threshold for bundles (leave blank for no warning)
+- Set custom low stock threshold per listing or bundle (default: 10)
 
 **Discord Templates**
 - Customize your Discord copy format in Account Settings

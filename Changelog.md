@@ -4,6 +4,46 @@ All notable changes to PrUnderground.
 
 ---
 
+## v1.1.0
+
+### New Features
+
+**Theme Customization**
+- 4 color palettes: Refined PrUn, PrUn Default, High Contrast, Monochrome
+- 2 tile styles: Filled (gradient backgrounds) or Lite (underline only)
+- Live preview in Account Settings
+- Quick Add chips match tile style selection
+
+**Bundle Status Column**
+- New STATUS column on bundle tables shows stock state at a glance
+- Badges: IN STOCK (green), LOW (orange), OUT (red), MTO (purple), ∞ (cyan)
+- Responsive display: badge at wide → dot at medium → colored qty at narrow
+- Clean handoff ensures only one indicator visible at each breakpoint
+- MTO bundles show ready count in parentheses with tooltip
+
+**Browse Page Improvements**
+- Collapsible filter section (hidden by default for cleaner embeds)
+- Active filters shown as removable pills above the table
+- Material search triggers on Tab/Enter only (no more premature searches)
+- Input clears after search - active filters shown as pills only
+- Sort indicator hidden when using default sort (updated:desc)
+- Unified filter UI between Listings and Bundles browse pages
+
+### UI Polish
+
+**Responsive Breakpoint Fixes**
+- Fixed 450-540px gap where colored qty appeared alongside status dot
+- Fixed wide-medium tier (724-986px) table overflow with horizontal scroll
+- Fixed QTY column expanding due to 180px min-width constraint
+- Row borders moved from cells to rows at narrow for consistent alignment
+
+**Dashboard Improvements**
+- Bundle column order corrected (Status before Items)
+- Fixed Edit/Delete button spacing in action columns
+- Added hover tooltips on truncated bundle names
+
+---
+
 ## v1.0.5
 
 ### New Features

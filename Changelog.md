@@ -17,8 +17,8 @@ All notable changes to PrUnderground.
 - `{date}` uses Discord's relative timestamp format (e.g., "2 hours ago")
 - Available variables: `{company_code}`, `{username}`, `{date}`, `{profile_url}`, `{listings_by_location}`
 
-**CX Price Display**
-- Real-time calculated prices for CX-relative listings (e.g., "CX.NC1-5%")
+**CX Price Display** *(suggested by @kaij)*
+- Real-time calculated prices for CX-relative listings (e.g., "CX.AI1-25% (112/u)")
 - Automatic price sync every 30 minutes via FIO
 - Freshness indicator shows when prices were last updated
 

@@ -4,6 +4,46 @@ All notable changes to PrUnderground.
 
 ---
 
+## v1.0.5
+
+### New Features
+
+**Low Stock Thresholds**
+- Set custom low stock threshold per listing (default: 10)
+- Optional threshold for bundles (leave blank for no warning)
+
+**Discord Templates**
+- Customize your Discord copy format in Account Settings
+- Live preview updates as you type
+- `{date}` uses Discord's relative timestamp format (e.g., "2 hours ago")
+- Available variables: `{company_code}`, `{username}`, `{date}`, `{profile_url}`, `{listings_by_location}`
+
+**CX Price Display**
+- Real-time calculated prices for CX-relative listings (e.g., "CX.NC1-5%")
+- Automatic price sync every 30 minutes via FIO
+- Freshness indicator shows when prices were last updated
+
+**Admin Dashboard**
+- Usage telemetry with daily/weekly/monthly metrics
+- Admin-only access via `ADMIN_USERNAMES` environment variable
+- Force CX Update button for immediate price sync
+- Restart Container button for quick deployments
+
+### Technical
+- Background scheduler (APScheduler) for periodic tasks
+- New database tables: `exchanges`, `usage_stats`
+
+### Upgrade Notes
+- Run migration scripts before starting:
+  ```bash
+  python scripts/add_low_stock_threshold.py
+  python scripts/add_discord_template.py
+  python scripts/add_exchange_table.py
+  python scripts/add_usage_stats.py
+  ```
+
+---
+
 ## v1.0.4
 
 ### New Features

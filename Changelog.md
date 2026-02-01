@@ -4,6 +4,31 @@ All notable changes to PrUnderground.
 
 ---
 
+## v1.1.1
+
+### Fixed
+
+- **Discord timestamp accuracy** — The `{date}` variable now shows when you copied the text, not when you last synced with FIO
+
+### Improved
+
+- **Theme preferences persist to account** — Color palette and tile style are now saved to your account instead of browser localStorage. Preferences sync across devices and survive browser data clears. Existing localStorage settings migrate automatically on first login.
+
+### Added
+
+- **Embed navigation protocol** — When loaded with `?embed=1`, PrUnderground sends postMessage events to the parent frame instead of navigating directly. This enables integration with a future native rPrUn command.
+  - `pru:ready` — Sent on page load with current path
+  - `pru:navigate` — Sent on link clicks with destination path/URL
+
+### Upgrade Notes
+
+- Run migration script after updating:
+  ```bash
+  python scripts/add_theme_columns.py
+  ```
+
+---
+
 ## v1.1.0
 
 ### New Features

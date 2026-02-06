@@ -4,6 +4,28 @@ All notable changes to PrUnderground.
 
 ---
 
+## v1.1.2
+
+### Added
+
+- **Managing Director name** — Set your in-game MD name in Account Settings. Displayed as the seller name on browse, bundles, and profile pages with a copy button for quick contract creation. Falls back to FIO username if not set.
+- **Discord username** — Optional field in Account Settings. Displayed on your public profile page with a copy button.
+- **Copy-to-clipboard buttons** — One-click copy on material tickers, prices, locations, and seller names across all listing tables. Green flash confirms the copy.
+- **Stock status sorting** — Status column on the browse page is now sortable. Click the header to sort by availability.
+
+### Improved
+
+- **Browse page default sort** — Now shows available items first (In Stock, Low Stock) above unavailable (Out of Stock), with most recently updated as tiebreaker. Previously sorted by updated date only.
+
+### Upgrade Notes
+
+- Run migration script after updating:
+  ```bash
+  python scripts/add_contact_columns.py
+  ```
+
+---
+
 ## v1.1.1
 
 ### Fixed

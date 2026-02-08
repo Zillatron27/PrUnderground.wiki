@@ -17,6 +17,10 @@ All notable changes to PrUnderground.
 
 - **Browse page default sort** — Now shows available items first (In Stock, Low Stock) above unavailable (Out of Stock), with most recently updated as tiebreaker. Previously sorted by updated date only.
 
+### Fixed
+
+- **Copy buttons hidden on narrowest viewport** — Copy-to-clipboard buttons on listing tables are hidden at 450px and below to prevent layout overflow.
+
 ### Upgrade Notes
 
 - Run migration script after updating:
